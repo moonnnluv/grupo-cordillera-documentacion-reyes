@@ -1,0 +1,4 @@
+http://localhost:8084/swagger-ui.html   (ms-auth)
+http://localhost:8081/swagger-ui.html   (ms-datos)
+http://localhost:8082/swagger-ui.html   (ms-kpi)
+http://localhost:8083/swagger-ui.html   (ms-reportes)
